@@ -1,3 +1,6 @@
+# Archived
+I recommend you to use Windhawk with [Customize Windows notifications placement](https://windhawk.net/mods/notifications-placement) mod installed instead. I will not be updating this anymore.
+
 # Notification at Top
 Move Windows 11 / 10 notifications to the top of the screen.  
 Update 1.1.0: Support For Microsoft Teams (Work, School, Personal) Notifications. Thanks [shankarnewton](https://github.com/shankarnewton) For The Suggestion.
